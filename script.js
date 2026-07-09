@@ -62,7 +62,7 @@ addToCartButtons.forEach((button, index) => {
 
         // SHOW MESSAGE
 
-        alert(product.name + " added to your cart!");
+alert("Your product is added to cart!");
 
     });
 
