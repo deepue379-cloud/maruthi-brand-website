@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Checkout | Maruthi Brand</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>MARUTHI BRAND</h1>
+        <p>Enjoy the Taste & Purity</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+           <a href="about.html">About Us</a>
+          <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart 🛒</a>
+        </nav>
+    </header>
+
+
+    <main>
+
+        <section class="checkout-section">
+
+            <h2>Complete Your Order</h2>
+
+            <p class="checkout-subtitle">
+                Enter your delivery details below
+            </p>
+
+
+            <div class="checkout-container">
+
+
+                <!-- ORDER SUMMARY -->
+
+                <div class="checkout-order-summary">
+
+                    <h3>Your Order Summary</h3>
+
+                    <div id="checkout-items"></div>
+
+                    <div class="checkout-total">
+
+                        <strong>Total Amount:</strong>
+
+                        <strong>
+                            ₹<span id="checkout-total">0.00</span>
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CUSTOMER DETAILS FORM -->
+
+                <form id="checkout-form">
+
+
+                    <label for="customer-name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+
+                    <label for="customer-phone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="customer-phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+
+                    <label for="customer-address">
+                        Delivery Address
+                    </label>
+
+                    <textarea
+                        id="customer-address"
+                        placeholder="Enter your complete delivery address"
+                        required
+                    ></textarea>
+
+
+                    <label for="customer-city">
+                        City
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-city"
+                        placeholder="Enter your city"
+                        required
+                    >
+
+
+                    <label for="customer-pincode">
+                        Pincode
+                    </label>
+
+                    <input
+                        type="text"
+                        id="customer-pincode"
+                        placeholder="Enter your pincode"
+                        required
+                    >
+
+
+                    <button type="submit">
+                        Place Order on WhatsApp
+                    </button>
+
+
+                </form>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <h3>MARUTHI BRAND</h3>
+
+        <p>Enjoy the Taste & Purity</p>
+
+        <p>© 2026 Maruthi Brand. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
